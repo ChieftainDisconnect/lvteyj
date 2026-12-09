@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+data/cache/*.csv
+data/cache/*.meta.json
+!data/cache/.gitkeep
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+dist/
+build/
+*.egg
+
+# Ephemeral tooling (e.g. local MCP server unpack)
+package/
+modelcontextprotocol-server-github-*.tgz
